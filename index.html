@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>115浏览器 - 115 一路有我 | 官方下载</title>
+<meta name="description" content="115浏览器以数字115为名，极致简约、数字生活、云端同步。下载115浏览器，115一路有我。">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="keywords" content="115浏览器,115,数字浏览器,云端同步,极速浏览器,浏览器下载">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;background:#0f172a;color:#d4d4d4;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 48px;display:flex;align-items:center;justify-content:space-between;background:rgba(15,23,42,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(59,130,246,.06)}
+.nav-logo{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:800;color:#fff}
+.nav-logo .hl{color:#3b82f6}
+.nav-dl{display:flex;gap:8px}
+.nav-dl a{padding:6px 18px;border-radius:6px;font-size:12px;font-weight:600;transition:all .25s;white-space:nowrap}
+.nav-dl .btn-pc{background:#3b82f6;color:#fff}
+.nav-dl .btn-pc:hover{background:#2563eb;transform:translateY(-1px)}
+.nav-dl .btn-mb{background:rgba(255,255,255,.04);color:#737373;border:1px solid rgba(255,255,255,.06)}
+.nav-dl .btn-mb:hover{background:rgba(255,255,255,.07);color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;padding:90px 48px 50px;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 25%,rgba(59,130,246,.04) 0%,transparent 45%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:900px;width:100%;margin:0 auto;display:flex;align-items:center;gap:50px}
+.hero-left{flex:1}
+.hero-left .tag{display:inline-flex;align-items:center;gap:5px;padding:4px 14px;font-size:11px;font-weight:600;background:rgba(59,130,246,.06);color:#60a5fa;border:1px solid rgba(59,130,246,.08);margin-bottom:14px}
+.hero-left h1{font-size:clamp(28px,4vw,42px);font-weight:800;line-height:1.12;margin-bottom:10px;color:#fff}
+.hero-left h1 .hl{color:#3b82f6}
+.hero-left p{font-size:15px;color:#737373;line-height:1.7;margin-bottom:6px}
+.hero-left .p2{font-size:13px;color:#3f3f46;margin-bottom:26px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-btns a{display:inline-flex;align-items:center;gap:8px;padding:11px 28px;border-radius:6px;font-size:14px;font-weight:700;transition:all .3s}
+.hero-btns .dl-pc{background:#3b82f6;color:#fff;box-shadow:0 3px 12px rgba(59,130,246,.12)}
+.hero-btns .dl-pc:hover{transform:translateY(-2px);background:#2563eb}
+.hero-btns .dl-mb{background:rgba(255,255,255,.06);color:#d4d4d4;border:1px solid rgba(255,255,255,.06)}
+.hero-btns .dl-mb:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+.hero-btns svg{width:16px;height:16px}
+.hero-right{flex:1;display:flex;justify-content:center}
+.hero-digits{display:flex;gap:4px;align-items:center;font-weight:900;line-height:1}
+.hero-digits .d{font-size:clamp(80px,16vw,160px);background:linear-gradient(135deg,#3b82f6,#60a5fa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-.04em;opacity:.9}
+.hero-digits .d:nth-child(2){opacity:.7}
+.section{padding:80px 48px}
+.section-title{text-align:center;font-size:clamp(22px,3vw,32px);font-weight:700;color:#f1f5f9;margin-bottom:6px}
+.section-sub{text-align:center;font-size:13px;color:#525252;max-width:460px;margin:0 auto 32px}
+.num-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;max-width:860px;margin:0 auto}
+.num-card{padding:28px 22px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.04);border-radius:12px;text-align:center;transition:all .3s}
+.num-card:hover{transform:translateY(-4px);border-color:rgba(59,130,246,.06);background:rgba(59,130,246,.02)}
+.num-card .ni{font-size:30px;font-weight:900;color:rgba(59,130,246,.12);margin-bottom:6px}
+.num-card h4{font-size:14px;font-weight:700;color:#e2e8f0;margin-bottom:4px}
+.num-card p{font-size:12px;color:#525252;line-height:1.5}
+.dl-section{text-align:center;padding:80px 48px}
+.dl-inner{max-width:520px;margin:0 auto}
+.dl-inner h2{font-size:clamp(20px,2.8vw,28px);font-weight:700;color:#f1f5f9;margin-bottom:6px}
+.dl-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.dl-btns a{display:inline-flex;align-items:center;gap:8px;padding:11px 30px;border-radius:6px;font-size:14px;font-weight:700;min-width:160px;justify-content:center;transition:all .3s}
+.dl-btns .dl-pc-big{background:#3b82f6;color:#fff;box-shadow:0 3px 12px rgba(59,130,246,.12)}
+.dl-btns .dl-pc-big:hover{transform:translateY(-3px);background:#2563eb}
+.dl-btns .dl-mb-big{background:rgba(255,255,255,.06);color:#d4d4d4;border:1px solid rgba(255,255,255,.06)}
+.dl-btns .dl-mb-big:hover{background:rgba(255,255,255:.09);color:#fff;transform:translateY(-3px)}
+.dl-btns svg{width:16px;height:16px}.dl-note{font-size:10px;color:#3f3f46;margin-top:12px}
+.footer{padding:24px 48px;text-align:center;border-top:1px solid rgba(255,255,255,.03)}
+.footer p{font-size:11px;color:#3f3f46;line-height:1.8}
+.footer a{color:#525252;transition:color .2s}
+.footer a:hover{color:#737373}
+@media(max-width:900px){
+.nav{padding:12px 20px}.hero{padding:72px 20px 40px}.hero-inner{flex-direction:column;gap:30px}.hero-right{order:-1}.hero-left{text-align:center}.hero-left p{margin:0 auto 6px}.hero-btns{justify-content:center}.num-grid{grid-template-columns:1fr;max-width:360px}.section{padding:56px 20px}
+}
+@media(max-width:480px){
+.nav{padding:10px 14px}.nav-logo{font-size:16px}.nav-dl a{padding:4px 12px;font-size:11px}.hero{padding:56px 14px 36px}.hero-left h1{font-size:26px}.hero-btns{flex-direction:column;align-items:center}.hero-btns a{width:100%;justify-content:center}.section{padding:40px 14px}.dl-btns{flex-direction:column;align-items:center}.dl-btns a{width:100%}.footer{padding:16px 14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav">
+    <a href="/" class="nav-logo"><span class="hl">115</span>浏览器</a>
+    <div class="nav-dl">
+        <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="btn-pc">PC端下载</a>
+        <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="btn-mb">移动端下载</a>
+    </div>
+</nav>
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+        <div class="hero-left">
+            <div class="tag">DIGITAL LIFE</div>
+            <h1><span class="hl">115</span> 一路有我</h1>
+            <p>以数字115为名的浏览器——极致简约、数字生活<br>云端同步，一路相伴</p>
+            <p class="p2">支持 Windows / macOS / iOS / Android</p>
+            <div class="hero-btns">
+                <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-pc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="9" y1="6" x2="15" y2="6"/></svg>PC端下载</a>
+                <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-mb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>移动端下载</a>
+            </div>
+        </div>
+        <div class="hero-right"><div class="hero-digits"><span class="d">1</span><span class="d">1</span><span class="d">5</span></div></div>
+    </div>
+</section>
+<section class="section">
+    <h2 class="section-title">数字三一</h2>
+    <p class="section-sub">三个一，成就115</p>
+    <div class="num-grid">
+        <div class="num-card"><div class="ni">1</div><h4>一触即达</h4><p>极速启动、秒开页面。115浏览器优化加载链路，让每一次点击都一触即达。</p></div>
+        <div class="num-card"><div class="ni">1</div><h4>一路同步</h4><p>云端数据实时同步，手机电脑无缝切换。一路相伴，数据随行。</p></div>
+        <div class="num-card"><div class="ni">5</div><h4>五重防护</h4><p>五层安全防护体系，从网络到数据全面守护。让浏览无忧，安全一路随行。</p></div>
+    </div>
+</section>
+<section class="dl-section">
+    <div class="dl-inner">
+        <h2>下载 115 浏览器</h2>
+        <div class="dl-btns">
+            <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-pc-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/></svg>PC端下载</a>
+            <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-mb-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>移动端下载</a>
+        </div>
+        <p class="dl-note">下载即表示同意 用户协议 和 隐私政策</p>
+    </div>
+</section>
+<footer class="footer"><p>&copy; 2026 115浏览器 All Rights Reserved.</p><p style="margin-top:4px"><a href="#">隐私政策</a> · <a href="#">用户协议</a> · <a href="#">联系我们</a></p></footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body>
+</html>
